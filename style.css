@@ -1,0 +1,56 @@
+
+/* Basic reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Website colours */
+:root {
+    --green: #315C42;
+    --cream: #F5F0E5;
+    --brown: #49372D;
+}
+
+/* Navigation */
+header {
+    background-color: var(--cream);
+    padding: 20px 6%;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Logo */
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--green);
+    letter-spacing: 3px;
+}
+
+/* Navigation links */
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--brown);
+    font-size: 15px;
+}
+
+/* Menu button */
+.nav-button {
+    background-color: var(--green);
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 5px;
+}
